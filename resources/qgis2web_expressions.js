@@ -766,443 +766,420 @@ function fnc_project_color(values, context) {
 
 
 
-function exp_lotsdechaleursurbains_4rule0_eval_expression(context) {
-    // ICU_mean <= 0.29999999999999999
+function exp_Diversitrsidentielle_2rule0_eval_expression(context) {
+    // somme_logements = 0 OR sum_LOG IS NULL
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return (feature.get('ICU_mean')  <= 0.3);
+        return ((feature.get('somme_logements')  == 0) || (feature.get('sum_LOG')  === null));
     } else {
-        return (feature.get('ICU_mean')  <= 0.3);
+        return ((feature.get('somme_logements')  == 0) || (feature.get('sum_LOG')  === null));
     }
 }
 
 
-function exp_lotsdechaleursurbains_4rule1_eval_expression(context) {
-    // ICU_mean > 0.29999999999999999 AND ICU_mean <= 0.59999999999999998
+function exp_Diversitrsidentielle_2rule1_eval_expression(context) {
+    // somme_logements >= 1 AND tx_0_1_chmbr >= 20 AND tx_2_chmbr >= 20 AND tx_3p_chmbr >= 20
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((feature.get('ICU_mean')  > 0.3) && (feature.get('ICU_mean')  <= 0.6));
+        return ((((feature.get('somme_logements')  >= 1) && (feature.get('tx_0_1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  >= 20));
     } else {
-        return ((feature.get('ICU_mean')  > 0.3) && (feature.get('ICU_mean')  <= 0.6));
+        return ((((feature.get('somme_logements')  >= 1) && (feature.get('tx_0_1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  >= 20));
     }
 }
 
 
-function exp_lotsdechaleursurbains_4rule2_eval_expression(context) {
-    // ICU_mean > 0.59999999999999998 AND ICU_mean <= 0.69999999999999996
+function exp_Diversitrsidentielle_2rule2_eval_expression(context) {
+    // somme_logements >= 1 AND tx_0_1_chmbr >= 20 AND tx_2_chmbr >= 20 AND tx_3p_chmbr < 20
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((feature.get('ICU_mean')  > 0.6) && (feature.get('ICU_mean')  <= 0.7));
+        return ((((feature.get('somme_logements')  >= 1) && (feature.get('tx_0_1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  < 20));
     } else {
-        return ((feature.get('ICU_mean')  > 0.6) && (feature.get('ICU_mean')  <= 0.7));
+        return ((((feature.get('somme_logements')  >= 1) && (feature.get('tx_0_1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  < 20));
     }
 }
 
 
-function exp_lotsdechaleursurbains_4rule3_eval_expression(context) {
-    // ICU_mean > 0.69999999999999996
+function exp_Diversitrsidentielle_2rule3_eval_expression(context) {
+    // somme_logements >= 1 AND tx_0_1_chmbr >= 20 AND tx_2_chmbr < 20 AND tx_3p_chmbr >= 20
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return (feature.get('ICU_mean')  > 0.7);
+        return ((((feature.get('somme_logements')  >= 1) && (feature.get('tx_0_1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  < 20)) && (feature.get('tx_3p_chmbr')  >= 20));
     } else {
-        return (feature.get('ICU_mean')  > 0.7);
+        return ((((feature.get('somme_logements')  >= 1) && (feature.get('tx_0_1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  < 20)) && (feature.get('tx_3p_chmbr')  >= 20));
     }
 }
 
 
-function exp_Superficiedeparcfrais400m_5rule0_eval_expression(context) {
-    // sum_LOG >= 0 AND surface_IFU IS NULL
+function exp_Diversitrsidentielle_2rule4_eval_expression(context) {
+    // somme_logements >= 1 AND tx_0_1_chmbr < 20 AND tx_2_chmbr >= 20 AND tx_3p_chmbr >= 20
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((feature.get('sum_LOG')  >= 0) && (feature.get('surface_IFU')  === null));
+        return ((((feature.get('somme_logements')  >= 1) && (feature.get('tx_0_1_chmbr')  < 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  >= 20));
     } else {
-        return ((feature.get('sum_LOG')  >= 0) && (feature.get('surface_IFU')  === null));
+        return ((((feature.get('somme_logements')  >= 1) && (feature.get('tx_0_1_chmbr')  < 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  >= 20));
     }
 }
 
 
-function exp_Superficiedeparcfrais400m_5rule1_eval_expression(context) {
-    // sum_LOG >= 0 AND surface_IFU >= 0 AND surface_IFU <= 250
+function exp_Diversitrsidentielle_2rule5_eval_expression(context) {
+    // somme_logements >= 1 AND tx_0_1_chmbr >= 20 AND tx_2_chmbr < 20 AND tx_3p_chmbr < 20
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return (((feature.get('sum_LOG')  >= 0) && (feature.get('surface_IFU')  >= 0)) && (feature.get('surface_IFU')  <= 250.0));
+        return ((((feature.get('somme_logements')  >= 1) && (feature.get('tx_0_1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  < 20)) && (feature.get('tx_3p_chmbr')  < 20));
     } else {
-        return (((feature.get('sum_LOG')  >= 0) && (feature.get('surface_IFU')  >= 0)) && (feature.get('surface_IFU')  <= 250.0));
+        return ((((feature.get('somme_logements')  >= 1) && (feature.get('tx_0_1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  < 20)) && (feature.get('tx_3p_chmbr')  < 20));
     }
 }
 
 
-function exp_Superficiedeparcfrais400m_5rule2_eval_expression(context) {
-    // sum_LOG >= 0 AND surface_IFU > 250 AND surface_IFU <= 500
+function exp_Diversitrsidentielle_2rule6_eval_expression(context) {
+    // somme_logements >= 1 AND tx_0_1_chmbr < 20 AND tx_2_chmbr >= 20 AND tx_3p_chmbr < 20
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return (((feature.get('sum_LOG')  >= 0) && (feature.get('surface_IFU')  > 250.0)) && (feature.get('surface_IFU')  <= 500.0));
+        return ((((feature.get('somme_logements')  >= 1) && (feature.get('tx_0_1_chmbr')  < 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  < 20));
     } else {
-        return (((feature.get('sum_LOG')  >= 0) && (feature.get('surface_IFU')  > 250.0)) && (feature.get('surface_IFU')  <= 500.0));
+        return ((((feature.get('somme_logements')  >= 1) && (feature.get('tx_0_1_chmbr')  < 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  < 20));
     }
 }
 
 
-function exp_Superficiedeparcfrais400m_5rule3_eval_expression(context) {
-    // sum_LOG >= 0 AND surface_IFU > 500 AND surface_IFU <= 1500
+function exp_Diversitrsidentielle_2rule7_eval_expression(context) {
+    // somme_logements >= 1 AND tx_0_1_chmbr < 20 AND tx_2_chmbr < 20 AND tx_3p_chmbr >= 20
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return (((feature.get('sum_LOG')  >= 0) && (feature.get('surface_IFU')  > 500.0)) && (feature.get('surface_IFU')  <= 1500.0));
+        return ((((feature.get('somme_logements')  >= 1) && (feature.get('tx_0_1_chmbr')  < 20)) && (feature.get('tx_2_chmbr')  < 20)) && (feature.get('tx_3p_chmbr')  >= 20));
     } else {
-        return (((feature.get('sum_LOG')  >= 0) && (feature.get('surface_IFU')  > 500.0)) && (feature.get('surface_IFU')  <= 1500.0));
+        return ((((feature.get('somme_logements')  >= 1) && (feature.get('tx_0_1_chmbr')  < 20)) && (feature.get('tx_2_chmbr')  < 20)) && (feature.get('tx_3p_chmbr')  >= 20));
     }
 }
 
 
-function exp_Superficiedeparcfrais400m_5rule4_eval_expression(context) {
-    // sum_LOG >= 0 AND surface_IFU > 1500
+function exp_Tauxdemnageslocataires_3rule0_eval_expression(context) {
+    // somme_logements = 0 OR somme_logements IS NULL
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((feature.get('sum_LOG')  >= 0) && (feature.get('surface_IFU')  > 1500.0));
+        return ((feature.get('somme_logements')  == 0) || (feature.get('somme_logements')  === null));
     } else {
-        return ((feature.get('sum_LOG')  >= 0) && (feature.get('surface_IFU')  > 1500.0));
+        return ((feature.get('somme_logements')  == 0) || (feature.get('somme_logements')  === null));
     }
 }
 
 
-function exp_Diversitdelogementselonlenombredechambres_6rule0_eval_expression(context) {
-    // sum_LOG = 0 OR sum_LOG IS NULL
+function exp_Tauxdemnageslocataires_3rule1_eval_expression(context) {
+    // somme_logements >= 1 AND tx_locataire < 10
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((feature.get('sum_LOG')  == 0) || (feature.get('sum_LOG')  === null));
+        return ((feature.get('somme_logements')  >= 1) && (feature.get('tx_locataire')  < 10));
     } else {
-        return ((feature.get('sum_LOG')  == 0) || (feature.get('sum_LOG')  === null));
+        return ((feature.get('somme_logements')  >= 1) && (feature.get('tx_locataire')  < 10));
     }
 }
 
 
-function exp_Diversitdelogementselonlenombredechambres_6rule1_eval_expression(context) {
-    // sum_LOG >= 1 AND "tx_0-1_chmbr" >= 20 AND tx_2_chmbr >= 20 AND tx_3p_chmbr >= 20
+function exp_Tauxdemnageslocataires_3rule2_eval_expression(context) {
+    // somme_logements >= 1 AND tx_locataire >= 10 AND tx_locataire < 20
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((((feature.get('sum_LOG')  >= 1) && (feature.get('tx_0-1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  >= 20));
+        return (((feature.get('somme_logements')  >= 1) && (feature.get('tx_locataire')  >= 10)) && (feature.get('tx_locataire')  < 20));
     } else {
-        return ((((feature.get('sum_LOG')  >= 1) && (feature.get('tx_0-1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  >= 20));
+        return (((feature.get('somme_logements')  >= 1) && (feature.get('tx_locataire')  >= 10)) && (feature.get('tx_locataire')  < 20));
     }
 }
 
 
-function exp_Diversitdelogementselonlenombredechambres_6rule2_eval_expression(context) {
-    // sum_LOG >= 1 AND "tx_0-1_chmbr" >= 20 AND tx_2_chmbr >= 20 AND tx_3p_chmbr < 20
+function exp_Tauxdemnageslocataires_3rule3_eval_expression(context) {
+    // somme_logements >= 1 AND tx_locataire >= 20 AND tx_locataire < 30
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((((feature.get('sum_LOG')  >= 1) && (feature.get('tx_0-1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  < 20));
+        return (((feature.get('somme_logements')  >= 1) && (feature.get('tx_locataire')  >= 20)) && (feature.get('tx_locataire')  < 30));
     } else {
-        return ((((feature.get('sum_LOG')  >= 1) && (feature.get('tx_0-1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  < 20));
+        return (((feature.get('somme_logements')  >= 1) && (feature.get('tx_locataire')  >= 20)) && (feature.get('tx_locataire')  < 30));
     }
 }
 
 
-function exp_Diversitdelogementselonlenombredechambres_6rule3_eval_expression(context) {
-    // sum_LOG >= 1 AND "tx_0-1_chmbr" >= 20 AND tx_2_chmbr < 20 AND tx_3p_chmbr >= 20
+function exp_Tauxdemnageslocataires_3rule4_eval_expression(context) {
+    // somme_logements >= 1 AND tx_locataire >= 30 AND tx_locataire < 40
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((((feature.get('sum_LOG')  >= 1) && (feature.get('tx_0-1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  < 20)) && (feature.get('tx_3p_chmbr')  >= 20));
+        return (((feature.get('somme_logements')  >= 1) && (feature.get('tx_locataire')  >= 30)) && (feature.get('tx_locataire')  < 40));
     } else {
-        return ((((feature.get('sum_LOG')  >= 1) && (feature.get('tx_0-1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  < 20)) && (feature.get('tx_3p_chmbr')  >= 20));
+        return (((feature.get('somme_logements')  >= 1) && (feature.get('tx_locataire')  >= 30)) && (feature.get('tx_locataire')  < 40));
     }
 }
 
 
-function exp_Diversitdelogementselonlenombredechambres_6rule4_eval_expression(context) {
-    // sum_LOG >= 1 AND "tx_0-1_chmbr" < 20 AND tx_2_chmbr >= 20 AND tx_3p_chmbr >= 20
+function exp_Tauxdemnageslocataires_3rule5_eval_expression(context) {
+    // somme_logements >= 1 AND tx_locataire >= 40 AND tx_locataire < 50
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((((feature.get('sum_LOG')  >= 1) && (feature.get('tx_0-1_chmbr')  < 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  >= 20));
+        return (((feature.get('somme_logements')  >= 1) && (feature.get('tx_locataire')  >= 40)) && (feature.get('tx_locataire')  < 50));
     } else {
-        return ((((feature.get('sum_LOG')  >= 1) && (feature.get('tx_0-1_chmbr')  < 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  >= 20));
+        return (((feature.get('somme_logements')  >= 1) && (feature.get('tx_locataire')  >= 40)) && (feature.get('tx_locataire')  < 50));
     }
 }
 
 
-function exp_Diversitdelogementselonlenombredechambres_6rule5_eval_expression(context) {
-    // sum_LOG >= 1 AND "tx_0-1_chmbr" >= 20 AND tx_2_chmbr < 20 AND tx_3p_chmbr < 20
+function exp_Tauxdemnageslocataires_3rule6_eval_expression(context) {
+    // somme_logements >= 1 AND tx_locataire >= 50
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((((feature.get('sum_LOG')  >= 1) && (feature.get('tx_0-1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  < 20)) && (feature.get('tx_3p_chmbr')  < 20));
+        return ((feature.get('somme_logements')  >= 1) && (feature.get('tx_locataire')  >= 50));
     } else {
-        return ((((feature.get('sum_LOG')  >= 1) && (feature.get('tx_0-1_chmbr')  >= 20)) && (feature.get('tx_2_chmbr')  < 20)) && (feature.get('tx_3p_chmbr')  < 20));
+        return ((feature.get('somme_logements')  >= 1) && (feature.get('tx_locataire')  >= 50));
     }
 }
 
 
-function exp_Diversitdelogementselonlenombredechambres_6rule6_eval_expression(context) {
-    // sum_LOG >= 1 AND "tx_0-1_chmbr" < 20 AND tx_2_chmbr >= 20 AND tx_3p_chmbr < 20
+function exp_Scoredestinations_4rule0_eval_expression(context) {
+    // somme_logements >= 1 AND DES_score <= 55
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((((feature.get('sum_LOG')  >= 1) && (feature.get('tx_0-1_chmbr')  < 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  < 20));
+        return ((feature.get('somme_logements')  >= 1) && (feature.get('DES_score')  <= 55));
     } else {
-        return ((((feature.get('sum_LOG')  >= 1) && (feature.get('tx_0-1_chmbr')  < 20)) && (feature.get('tx_2_chmbr')  >= 20)) && (feature.get('tx_3p_chmbr')  < 20));
+        return ((feature.get('somme_logements')  >= 1) && (feature.get('DES_score')  <= 55));
     }
 }
 
 
-function exp_Diversitdelogementselonlenombredechambres_6rule7_eval_expression(context) {
-    // sum_LOG >= 1 AND "tx_0-1_chmbr" < 20 AND tx_2_chmbr < 20 AND tx_3p_chmbr >= 20
+function exp_Scoredestinations_4rule1_eval_expression(context) {
+    // somme_logements >= 1 AND DES_score > 55 AND DES_score <= 80
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((((feature.get('sum_LOG')  >= 1) && (feature.get('tx_0-1_chmbr')  < 20)) && (feature.get('tx_2_chmbr')  < 20)) && (feature.get('tx_3p_chmbr')  >= 20));
+        return (((feature.get('somme_logements')  >= 1) && (feature.get('DES_score')  > 55)) && (feature.get('DES_score')  <= 80));
     } else {
-        return ((((feature.get('sum_LOG')  >= 1) && (feature.get('tx_0-1_chmbr')  < 20)) && (feature.get('tx_2_chmbr')  < 20)) && (feature.get('tx_3p_chmbr')  >= 20));
+        return (((feature.get('somme_logements')  >= 1) && (feature.get('DES_score')  > 55)) && (feature.get('DES_score')  <= 80));
     }
 }
 
 
-function exp_Tauxdemnageslocataires_7rule0_eval_expression(context) {
-    // sum_LOG = 0 OR sum_LOG IS NULL
+function exp_Scoredestinations_4rule2_eval_expression(context) {
+    // somme_logements >= 1 AND DES_score > 80 AND DES_score < 100
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((feature.get('sum_LOG')  == 0) || (feature.get('sum_LOG')  === null));
+        return (((feature.get('somme_logements')  >= 1) && (feature.get('DES_score')  > 80)) && (feature.get('DES_score')  < 100));
     } else {
-        return ((feature.get('sum_LOG')  == 0) || (feature.get('sum_LOG')  === null));
+        return (((feature.get('somme_logements')  >= 1) && (feature.get('DES_score')  > 80)) && (feature.get('DES_score')  < 100));
     }
 }
 
 
-function exp_Tauxdemnageslocataires_7rule1_eval_expression(context) {
-    // sum_LOG >= 1 AND tx_locataire < 10
+function exp_Scoredestinations_4rule3_eval_expression(context) {
+    // somme_logements >= 1 AND DES_score = 100
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((feature.get('sum_LOG')  >= 1) && (feature.get('tx_locataire')  < 10));
+        return ((feature.get('somme_logements')  >= 1) && (feature.get('DES_score')  == 100));
     } else {
-        return ((feature.get('sum_LOG')  >= 1) && (feature.get('tx_locataire')  < 10));
+        return ((feature.get('somme_logements')  >= 1) && (feature.get('DES_score')  == 100));
     }
 }
 
 
-function exp_Tauxdemnageslocataires_7rule2_eval_expression(context) {
-    // sum_LOG >= 1 AND tx_locataire >= 10 AND tx_locataire < 20
+function exp_Scoredestinations_4rule4_eval_expression(context) {
+    // somme_logements = 0 OR somme_logements IS NULL
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return (((feature.get('sum_LOG')  >= 1) && (feature.get('tx_locataire')  >= 10)) && (feature.get('tx_locataire')  < 20));
+        return ((feature.get('somme_logements')  == 0) || (feature.get('somme_logements')  === null));
     } else {
-        return (((feature.get('sum_LOG')  >= 1) && (feature.get('tx_locataire')  >= 10)) && (feature.get('tx_locataire')  < 20));
+        return ((feature.get('somme_logements')  == 0) || (feature.get('somme_logements')  === null));
     }
 }
 
 
-function exp_Tauxdemnageslocataires_7rule3_eval_expression(context) {
-    // sum_LOG >= 1 AND tx_locataire >= 20 AND tx_locataire < 30
+function exp_Tauxmarchabilit_5rule0_eval_expression(context) {
+    // taux_voies_march_combine <= 25
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return (((feature.get('sum_LOG')  >= 1) && (feature.get('tx_locataire')  >= 20)) && (feature.get('tx_locataire')  < 30));
+        return (feature.get('taux_voies_march_combine')  <= 25.0);
     } else {
-        return (((feature.get('sum_LOG')  >= 1) && (feature.get('tx_locataire')  >= 20)) && (feature.get('tx_locataire')  < 30));
+        return (feature.get('taux_voies_march_combine')  <= 25.0);
     }
 }
 
 
-function exp_Tauxdemnageslocataires_7rule4_eval_expression(context) {
-    // sum_LOG >= 1 AND tx_locataire >= 30 AND tx_locataire < 40
+function exp_Tauxmarchabilit_5rule1_eval_expression(context) {
+    // taux_voies_march_combine > 25 AND taux_voies_march_combine <= 50
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return (((feature.get('sum_LOG')  >= 1) && (feature.get('tx_locataire')  >= 30)) && (feature.get('tx_locataire')  < 40));
+        return ((feature.get('taux_voies_march_combine')  > 25.0) && (feature.get('taux_voies_march_combine')  <= 50.0));
     } else {
-        return (((feature.get('sum_LOG')  >= 1) && (feature.get('tx_locataire')  >= 30)) && (feature.get('tx_locataire')  < 40));
+        return ((feature.get('taux_voies_march_combine')  > 25.0) && (feature.get('taux_voies_march_combine')  <= 50.0));
     }
 }
 
 
-function exp_Tauxdemnageslocataires_7rule5_eval_expression(context) {
-    // sum_LOG >= 1 AND tx_locataire >= 40 AND tx_locataire < 50
+function exp_Tauxmarchabilit_5rule2_eval_expression(context) {
+    // taux_voies_march_combine > 50 AND taux_voies_march_combine <= 70
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return (((feature.get('sum_LOG')  >= 1) && (feature.get('tx_locataire')  >= 40)) && (feature.get('tx_locataire')  < 50));
+        return ((feature.get('taux_voies_march_combine')  > 50.0) && (feature.get('taux_voies_march_combine')  <= 70.0));
     } else {
-        return (((feature.get('sum_LOG')  >= 1) && (feature.get('tx_locataire')  >= 40)) && (feature.get('tx_locataire')  < 50));
+        return ((feature.get('taux_voies_march_combine')  > 50.0) && (feature.get('taux_voies_march_combine')  <= 70.0));
     }
 }
 
 
-function exp_Tauxdemnageslocataires_7rule6_eval_expression(context) {
-    // sum_LOG >= 1 AND tx_locataire >= 50
+function exp_Tauxmarchabilit_5rule3_eval_expression(context) {
+    // taux_voies_march_combine > 70 AND taux_voies_march_combine <= 90
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((feature.get('sum_LOG')  >= 1) && (feature.get('tx_locataire')  >= 50));
+        return ((feature.get('taux_voies_march_combine')  > 70.0) && (feature.get('taux_voies_march_combine')  <= 90.0));
     } else {
-        return ((feature.get('sum_LOG')  >= 1) && (feature.get('tx_locataire')  >= 50));
+        return ((feature.get('taux_voies_march_combine')  > 70.0) && (feature.get('taux_voies_march_combine')  <= 90.0));
     }
 }
 
 
-function exp_Tauxdevoiriemarchablepondr_8rule0_eval_expression(context) {
-    // MOB_taux_voies_marchables <= 25
+function exp_Tauxmarchabilit_5rule4_eval_expression(context) {
+    // taux_voies_march_combine > 90
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return (feature.get('MOB_taux_voies_marchables')  <= 25.0);
+        return (feature.get('taux_voies_march_combine')  > 90.0);
     } else {
-        return (feature.get('MOB_taux_voies_marchables')  <= 25.0);
+        return (feature.get('taux_voies_march_combine')  > 90.0);
     }
 }
 
 
-function exp_Tauxdevoiriemarchablepondr_8rule1_eval_expression(context) {
-    // MOB_taux_voies_marchables > 25 AND MOB_taux_voies_marchables <= 50
+function exp_Tauxmarchabilit_5rule5_eval_expression(context) {
+    // taux_voies_march_combine IS NULL
+
+var val = context.feature.get('taux_voies_march_combine');
+    return (val === null || val === undefined || val === '' || Number.isNaN(Number(val)));
+}
+//     var feature = context.feature;
+//     
+//     if (feature.properties) {
+//         return (feature.get('taux_voies_march_combine')  === null);
+//     } else {
+//         return (feature.get('taux_voies_march_combine')  === null);
+//     }
+// }
+
+
+function exp_Profilsparent_7rule0_eval_expression(context) {
+    // "Profils parents" = '1 - Optimal'
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((feature.get('MOB_taux_voies_marchables')  > 25.0) && (feature.get('MOB_taux_voies_marchables')  <= 50.0));
+        return (feature.get('Profils parents')  == '1 - Optimal');
     } else {
-        return ((feature.get('MOB_taux_voies_marchables')  > 25.0) && (feature.get('MOB_taux_voies_marchables')  <= 50.0));
+        return (feature.get('Profils parents')  == '1 - Optimal');
     }
 }
 
 
-function exp_Tauxdevoiriemarchablepondr_8rule2_eval_expression(context) {
-    // MOB_taux_voies_marchables > 50 AND MOB_taux_voies_marchables <= 70
+function exp_Profilsparent_7rule1_eval_expression(context) {
+    // "Profils parents" = '2 - Bon'
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((feature.get('MOB_taux_voies_marchables')  > 50.0) && (feature.get('MOB_taux_voies_marchables')  <= 70.0));
+        return (feature.get('Profils parents')  == '2 - Bon');
     } else {
-        return ((feature.get('MOB_taux_voies_marchables')  > 50.0) && (feature.get('MOB_taux_voies_marchables')  <= 70.0));
+        return (feature.get('Profils parents')  == '2 - Bon');
     }
 }
 
 
-function exp_Tauxdevoiriemarchablepondr_8rule3_eval_expression(context) {
-    // MOB_taux_voies_marchables > 70 AND MOB_taux_voies_marchables <= 90
+function exp_Profilsparent_7rule2_eval_expression(context) {
+    // "Profils parents" = '3 - Moyen'
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((feature.get('MOB_taux_voies_marchables')  > 70.0) && (feature.get('MOB_taux_voies_marchables')  <= 90.0));
+        return (feature.get('Profils parents')  == '3 - Moyen');
     } else {
-        return ((feature.get('MOB_taux_voies_marchables')  > 70.0) && (feature.get('MOB_taux_voies_marchables')  <= 90.0));
+        return (feature.get('Profils parents')  == '3 - Moyen');
     }
 }
 
 
-function exp_Tauxdevoiriemarchablepondr_8rule4_eval_expression(context) {
-    // MOB_taux_voies_marchables > 90
+function exp_Profilsparent_7rule3_eval_expression(context) {
+    // "Profils parents" = '4 - Faible'
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return (feature.get('MOB_taux_voies_marchables')  > 90.0);
+        return (feature.get('Profils parents')  == '4 - Faible');
     } else {
-        return (feature.get('MOB_taux_voies_marchables')  > 90.0);
+        return (feature.get('Profils parents')  == '4 - Faible');
     }
 }
 
 
-function exp_Accessibilitdesdestinations_9rule0_eval_expression(context) {
-    // sum_LOG >= 0 AND DES_score <= 55
+function exp_Profilsparent_7rule4_eval_expression(context) {
+    // "Profils parents" = '0 - Hors catégorie'
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return ((feature.get('sum_LOG')  >= 0) && (feature.get('DES_score')  <= 55));
+        return (feature.get('Profils parents')  == '0 - Hors catégorie');
     } else {
-        return ((feature.get('sum_LOG')  >= 0) && (feature.get('DES_score')  <= 55));
+        return (feature.get('Profils parents')  == '0 - Hors catégorie');
     }
 }
 
 
-function exp_Accessibilitdesdestinations_9rule1_eval_expression(context) {
-    // sum_LOG >= 0 AND DES_score > 55 AND DES_score <= 80
+function exp_Masquesanslogements_8rule0_eval_expression(context) {
+    // "Profils parents" = '0 - Hors catégorie'
 
     var feature = context.feature;
     
     if (feature.properties) {
-        return (((feature.get('sum_LOG')  >= 0) && (feature.get('DES_score')  > 55)) && (feature.get('DES_score')  <= 80));
+        return (feature.get('Profils parents')  == '0 - Hors catégorie');
     } else {
-        return (((feature.get('sum_LOG')  >= 0) && (feature.get('DES_score')  > 55)) && (feature.get('DES_score')  <= 80));
-    }
-}
-
-
-function exp_Accessibilitdesdestinations_9rule2_eval_expression(context) {
-    // sum_LOG >= 0 AND DES_score > 80 AND DES_score < 100
-
-    var feature = context.feature;
-    
-    if (feature.properties) {
-        return (((feature.get('sum_LOG')  >= 0) && (feature.get('DES_score')  > 80)) && (feature.get('DES_score')  < 100));
-    } else {
-        return (((feature.get('sum_LOG')  >= 0) && (feature.get('DES_score')  > 80)) && (feature.get('DES_score')  < 100));
-    }
-}
-
-
-function exp_Accessibilitdesdestinations_9rule3_eval_expression(context) {
-    // sum_LOG >= 0 AND DES_score = 100
-
-    var feature = context.feature;
-    
-    if (feature.properties) {
-        return ((feature.get('sum_LOG')  >= 0) && (feature.get('DES_score')  == 100));
-    } else {
-        return ((feature.get('sum_LOG')  >= 0) && (feature.get('DES_score')  == 100));
-    }
-}
-
-
-function exp_Hexagonessanslogement_10rule0_eval_expression(context) {
-    // sum_LOG = 0 OR sum_LOG IS NULL
-
-    var feature = context.feature;
-    
-    if (feature.properties) {
-        return ((feature.get('sum_LOG')  == 0) || (feature.get('sum_LOG')  === null));
-    } else {
-        return ((feature.get('sum_LOG')  == 0) || (feature.get('sum_LOG')  === null));
+        return (feature.get('Profils parents')  == '0 - Hors catégorie');
     }
 }
