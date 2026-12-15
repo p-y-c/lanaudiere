@@ -1113,9 +1113,9 @@ function exp_Profilsparent_7rule0_eval_expression(context) {
     var feature = context.feature;
     
     if (feature.properties) {
-        return (feature.get('Profils parents')  == '1 - Optimal');
+        return (feature.get('Profils parents')  == '1');
     } else {
-        return (feature.get('Profils parents')  == '1 - Optimal');
+        return (feature.get('Profils parents')  == '1');
     }
 }
 
@@ -1126,9 +1126,9 @@ function exp_Profilsparent_7rule1_eval_expression(context) {
     var feature = context.feature;
     
     if (feature.properties) {
-        return (feature.get('Profils parents')  == '2 - Bon');
+        return (feature.get('Profils parents')  == '2');
     } else {
-        return (feature.get('Profils parents')  == '2 - Bon');
+        return (feature.get('Profils parents')  == '2');
     }
 }
 
@@ -1139,9 +1139,9 @@ function exp_Profilsparent_7rule2_eval_expression(context) {
     var feature = context.feature;
     
     if (feature.properties) {
-        return (feature.get('Profils parents')  == '3 - Moyen');
+        return (feature.get('Profils parents')  == '3');
     } else {
-        return (feature.get('Profils parents')  == '3 - Moyen');
+        return (feature.get('Profils parents')  == '3');
     }
 }
 
@@ -1152,9 +1152,9 @@ function exp_Profilsparent_7rule3_eval_expression(context) {
     var feature = context.feature;
     
     if (feature.properties) {
-        return (feature.get('Profils parents')  == '4 - Faible');
+        return (feature.get('Profils parents')  == '4');
     } else {
-        return (feature.get('Profils parents')  == '4 - Faible');
+        return (feature.get('Profils parents')  == '4');
     }
 }
 
@@ -1165,9 +1165,9 @@ function exp_Profilsparent_7rule4_eval_expression(context) {
     var feature = context.feature;
     
     if (feature.properties) {
-        return (feature.get('Profils parents')  == '0 - Hors catégorie');
+        return (feature.get('Profils parents')  == '0');
     } else {
-        return (feature.get('Profils parents')  == '0 - Hors catégorie');
+        return (feature.get('Profils parents')  == '0');
     }
 }
 

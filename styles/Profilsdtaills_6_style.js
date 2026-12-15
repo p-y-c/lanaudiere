@@ -5,7 +5,7 @@ function categories_Profilsdtaills_6(feature, value, size, resolution, labelText
                        placement, textAlign, offsetX, offsetY, overflow, repeat) {
     var valueStr = (value !== null && value !== undefined) ? value.toString() : 'default';
     switch(valueStr) {
-        case '1 - Optimal':
+        case '1':
             return [ new ol.style.Style({
         fill: new ol.style.Fill({color: 'rgba(253,231,37,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
@@ -14,7 +14,7 @@ function categories_Profilsdtaills_6(feature, value, size, resolution, labelText
     })];
 			break;
 
-        case '2a - Bon - force destinations':
+        case '2a':
             return [ new ol.style.Style({
         fill: new ol.style.Fill({color: 'rgba(173,220,48,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
@@ -23,7 +23,7 @@ function categories_Profilsdtaills_6(feature, value, size, resolution, labelText
     })];
 			break;
 
-        case '2b - Bon - force marchabilité':
+        case '2b':
             return [ new ol.style.Style({
         fill: new ol.style.Fill({color: 'rgba(94,201,98,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
@@ -32,7 +32,7 @@ function categories_Profilsdtaills_6(feature, value, size, resolution, labelText
     })];
 			break;
 
-        case '3a - Moyen - force habitation':
+        case '3a':
             return [ new ol.style.Style({
         fill: new ol.style.Fill({color: 'rgba(40,174,128,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
@@ -41,7 +41,7 @@ function categories_Profilsdtaills_6(feature, value, size, resolution, labelText
     })];
 			break;
 
-        case '3b - Moyen - force marchabilité':
+        case '3b':
             return [ new ol.style.Style({
         fill: new ol.style.Fill({color: 'rgba(44,114,142,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
@@ -50,7 +50,7 @@ function categories_Profilsdtaills_6(feature, value, size, resolution, labelText
     })];
 			break;
 
-        case '3c - Moyen - force destinations':
+        case '3c':
             return [ new ol.style.Style({
         fill: new ol.style.Fill({color: 'rgba(33,145,140,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
@@ -59,7 +59,7 @@ function categories_Profilsdtaills_6(feature, value, size, resolution, labelText
     })];
 			break;
 
-        case '4a - Faible - force habitation':
+        case '4a':
             return [ new ol.style.Style({
         fill: new ol.style.Fill({color: 'rgba(59,82,139,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
@@ -68,7 +68,7 @@ function categories_Profilsdtaills_6(feature, value, size, resolution, labelText
     })];
 			break;
 
-        case '4b - Faible':
+        case '4b':
             return [ new ol.style.Style({
         fill: new ol.style.Fill({color: 'rgba(71,45,123,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
@@ -77,7 +77,7 @@ function categories_Profilsdtaills_6(feature, value, size, resolution, labelText
     })];
 			break;
 
-        case '4c - Très faible':
+        case '4c':
             return [ new ol.style.Style({
         fill: new ol.style.Fill({color: 'rgba(68,1,84,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
@@ -86,7 +86,7 @@ function categories_Profilsdtaills_6(feature, value, size, resolution, labelText
     })];
 			break;
 
-        case '0 - Hors catégorie':
+        case '0':
             return [ new ol.style.Style({
         fill: new ol.style.Fill({color: 'rgba(204,204,204,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
