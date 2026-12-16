@@ -1,7 +1,7 @@
 var size = 0;
 var placement = 'point';
 
-var style_Tauxmarchabilit_5 = function(feature, resolution){
+var style_Tauxdemnageslocataires_7 = function(feature, resolution){
     var context = {
         feature: feature,
         variables: {}
@@ -23,58 +23,63 @@ var style_Tauxmarchabilit_5 = function(feature, resolution){
         labelText = String("");
     }
     
-        function rules_Tauxmarchabilit_5(feature, value) {
+        function rules_Tauxdemnageslocataires_7(feature, value) {
             var context = {
                 feature: feature,
                 variables: {}
             };
             // Start of if blocks and style check logic
-            
-            if (exp_Tauxmarchabilit_5rule5_eval_expression(context)) {
+            if (exp_Tauxdemnageslocataires_7rule0_eval_expression(context)) {
                       return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(204,204,204,0.7)'}),
+        fill: new ol.style.Fill({color: 'rgba(211,211,211,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
     })];
                     }
-            
-            
-                    else if (exp_Tauxmarchabilit_5rule1_eval_expression(context)) {
-                      return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(59,82,139,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-                    }
-                    else if (exp_Tauxmarchabilit_5rule2_eval_expression(context)) {
-                      return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(33,144,141,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-                    }
-                    else if (exp_Tauxmarchabilit_5rule3_eval_expression(context)) {
-                      return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(93,201,99,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-                    }
-                    else if (exp_Tauxmarchabilit_5rule4_eval_expression(context)) {
-                      return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(253,231,37,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-                    }
-                    else if (exp_Tauxmarchabilit_5rule0_eval_expression(context)) {
+                    else if (exp_Tauxdemnageslocataires_7rule1_eval_expression(context)) {
                       return [ new ol.style.Style({
         fill: new ol.style.Fill({color: 'rgba(68,1,84,0.7)'}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+                    }
+                    else if (exp_Tauxdemnageslocataires_7rule2_eval_expression(context)) {
+                      return [ new ol.style.Style({
+        fill: new ol.style.Fill({color: 'rgba(65,68,135,0.7)'}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+                    }
+                    else if (exp_Tauxdemnageslocataires_7rule3_eval_expression(context)) {
+                      return [ new ol.style.Style({
+        fill: new ol.style.Fill({color: 'rgba(42,120,142,0.7)'}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+                    }
+                    else if (exp_Tauxdemnageslocataires_7rule4_eval_expression(context)) {
+                      return [ new ol.style.Style({
+        fill: new ol.style.Fill({color: 'rgba(34,168,132,0.7)'}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+                    }
+                    else if (exp_Tauxdemnageslocataires_7rule5_eval_expression(context)) {
+                      return [ new ol.style.Style({
+        fill: new ol.style.Fill({color: 'rgba(122,209,81,0.7)'}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+                    }
+                    else if (exp_Tauxdemnageslocataires_7rule6_eval_expression(context)) {
+                      return [ new ol.style.Style({
+        fill: new ol.style.Fill({color: 'rgba(253,231,37,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
@@ -84,7 +89,7 @@ var style_Tauxmarchabilit_5 = function(feature, resolution){
                 return [];
             }
         }
-        var style = rules_Tauxmarchabilit_5(feature, value);
+        var style = rules_Tauxdemnageslocataires_7(feature, value);
         ;
 
     return style;

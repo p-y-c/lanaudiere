@@ -1,7 +1,7 @@
 var size = 0;
 var placement = 'point';
 
-var style_Scoredestinations_4 = function(feature, resolution){
+var style_Profilsparent_11 = function(feature, resolution){
     var context = {
         feature: feature,
         variables: {}
@@ -23,37 +23,13 @@ var style_Scoredestinations_4 = function(feature, resolution){
         labelText = String("");
     }
     
-        function rules_Scoredestinations_4(feature, value) {
+        function rules_Profilsparent_11(feature, value) {
             var context = {
                 feature: feature,
                 variables: {}
             };
             // Start of if blocks and style check logic
-            if (exp_Scoredestinations_4rule0_eval_expression(context)) {
-                      return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(68,1,84,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-                    }
-                    else if (exp_Scoredestinations_4rule1_eval_expression(context)) {
-                      return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(49,104,142,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-                    }
-                    else if (exp_Scoredestinations_4rule2_eval_expression(context)) {
-                      return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(53,183,121,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-                    }
-                    else if (exp_Scoredestinations_4rule3_eval_expression(context)) {
+            if (exp_Profilsparent_11rule0_eval_expression(context)) {
                       return [ new ol.style.Style({
         fill: new ol.style.Fill({color: 'rgba(253,231,37,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
@@ -61,9 +37,33 @@ var style_Scoredestinations_4 = function(feature, resolution){
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
     })];
                     }
-                    else if (exp_Scoredestinations_4rule4_eval_expression(context)) {
+                    else if (exp_Profilsparent_11rule1_eval_expression(context)) {
                       return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(230,230,230,0.7)'}),
+        fill: new ol.style.Fill({color: 'rgba(173,220,48,0.7)'}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+                    }
+                    else if (exp_Profilsparent_11rule2_eval_expression(context)) {
+                      return [ new ol.style.Style({
+        fill: new ol.style.Fill({color: 'rgba(40,174,128,0.7)'}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+                    }
+                    else if (exp_Profilsparent_11rule3_eval_expression(context)) {
+                      return [ new ol.style.Style({
+        fill: new ol.style.Fill({color: 'rgba(59,82,139,0.7)'}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+                    }
+                    else if (exp_Profilsparent_11rule4_eval_expression(context)) {
+                      return [ new ol.style.Style({
+        fill: new ol.style.Fill({color: 'rgba(204,204,204,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
@@ -73,7 +73,7 @@ var style_Scoredestinations_4 = function(feature, resolution){
                 return [];
             }
         }
-        var style = rules_Scoredestinations_4(feature, value);
+        var style = rules_Profilsparent_11(feature, value);
         ;
 
     return style;

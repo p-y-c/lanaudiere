@@ -1,7 +1,7 @@
 var size = 0;
 var placement = 'point';
 
-var style_Diversitrsidentielle_2 = function(feature, resolution){
+var style_Tauxmarchabilit_9 = function(feature, resolution){
     var context = {
         feature: feature,
         variables: {}
@@ -23,21 +23,46 @@ var style_Diversitrsidentielle_2 = function(feature, resolution){
         labelText = String("");
     }
     
-        function rules_Diversitrsidentielle_2(feature, value) {
+        function rules_Tauxmarchabilit_9(feature, value) {
             var context = {
                 feature: feature,
                 variables: {}
             };
             // Start of if blocks and style check logic
-            if (exp_Diversitrsidentielle_2rule0_eval_expression(context)) {
+            if (exp_Tauxmarchabilit_9rule5_eval_expression(context)) {
                       return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(211,211,211,0.7)'}),
+        fill: new ol.style.Fill({color: 'rgba(204,204,204,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
     })];
                     }
-                    else if (exp_Diversitrsidentielle_2rule1_eval_expression(context)) {
+
+                    else if (exp_Tauxmarchabilit_9rule1_eval_expression(context)) {
+                      return [ new ol.style.Style({
+        fill: new ol.style.Fill({color: 'rgba(59,82,139,0.7)'}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+                    }
+                    else if (exp_Tauxmarchabilit_9rule2_eval_expression(context)) {
+                      return [ new ol.style.Style({
+        fill: new ol.style.Fill({color: 'rgba(33,144,141,0.7)'}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+                    }
+                    else if (exp_Tauxmarchabilit_9rule3_eval_expression(context)) {
+                      return [ new ol.style.Style({
+        fill: new ol.style.Fill({color: 'rgba(93,201,99,0.7)'}),
+        text: createTextStyle(feature, resolution, labelText, labelFont,
+                              labelFill, placement, bufferColor,
+                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
+    })];
+                    }
+                    else if (exp_Tauxmarchabilit_9rule4_eval_expression(context)) {
                       return [ new ol.style.Style({
         fill: new ol.style.Fill({color: 'rgba(253,231,37,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
@@ -45,59 +70,18 @@ var style_Diversitrsidentielle_2 = function(feature, resolution){
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
     })];
                     }
-                    else if (exp_Diversitrsidentielle_2rule2_eval_expression(context)) {
-                      return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(110,206,88,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-                    }
-                    else if (exp_Diversitrsidentielle_2rule3_eval_expression(context)) {
-                      return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(53,183,121,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-                    }
-                    else if (exp_Diversitrsidentielle_2rule4_eval_expression(context)) {
-                      return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(31,158,137,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-                    }
-                    else if (exp_Diversitrsidentielle_2rule5_eval_expression(context)) {
-                      return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(62,73,137,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-                    }
-                    else if (exp_Diversitrsidentielle_2rule6_eval_expression(context)) {
-                      return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(72,40,120,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-                    }
-                    else if (exp_Diversitrsidentielle_2rule7_eval_expression(context)) {
+                    else if (exp_Tauxmarchabilit_9rule0_eval_expression(context)) {
                       return [ new ol.style.Style({
         fill: new ol.style.Fill({color: 'rgba(68,1,84,0.7)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
     })];
-                    }
-            else {
+                    }            else {
                 return [];
             }
         }
-        var style = rules_Diversitrsidentielle_2(feature, value);
+        var style = rules_Tauxmarchabilit_9(feature, value);
         ;
 
     return style;

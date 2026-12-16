@@ -1,7 +1,7 @@
 var size = 0;
 var placement = 'point';
 
-var style_ReseaudemarcheMandres_10 = function(feature, resolution){
+var style_ReseaudemarcheMandres_14 = function(feature, resolution){
     var context = {
         feature: feature,
         variables: {}
@@ -23,7 +23,7 @@ var style_ReseaudemarcheMandres_10 = function(feature, resolution){
         labelText = String("");
     }
     var style = [ new ol.style.Style({
-        stroke: new ol.style.Stroke({color: 'rgba(200,207,209,1.0)', lineDash: null, lineCap: 'round', lineJoin: 'round', width: 1.5}),
+        stroke: new ol.style.Stroke({color: 'rgba(200,207,209,1.0)', lineDash: null, lineCap: 'round', lineJoin: 'round', width: 5.699999999999999}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)

@@ -1,94 +1,57 @@
 var size = 0;
 var placement = 'point';
-function categories_Profilsdtaills_6(feature, value, size, resolution, labelText,
+function categories_IndicededfavorisationComRTS_3(feature, value, size, resolution, labelText,
                        labelFont, labelFill, bufferColor, bufferWidth,
                        placement, textAlign, offsetX, offsetY, overflow, repeat) {
     var valueStr = (value !== null && value !== undefined) ? value.toString() : 'default';
     switch(valueStr) {
-        case '1':
+        case 'C1':
             return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(253,231,37,0.7)'}),
+        fill: new ol.style.Fill({color: 'rgba(110,161,101,0.8)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
     })];
 			break;
 
-        case '2a':
+        case 'C2':
             return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(173,220,48,0.7)'}),
+        fill: new ol.style.Fill({color: 'rgba(255,236,176,0.8)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
     })];
 			break;
 
-        case '2b':
+        case 'C3':
             return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(94,201,98,0.7)'}),
+        fill: new ol.style.Fill({color: 'rgba(68,126,163,0.8)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
     })];
 			break;
 
-        case '3a':
+        case 'C4':
             return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(40,174,128,0.7)'}),
+        fill: new ol.style.Fill({color: 'rgba(235,133,93,0.8)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
     })];
 			break;
 
-        case '3b':
+        case 'C5':
             return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(44,114,142,0.7)'}),
+        fill: new ol.style.Fill({color: 'rgba(122,70,130,0.8)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
     })];
 			break;
-
-        case '3c':
+default:
             return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(33,145,140,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case '4a':
-            return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(59,82,139,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case '4b':
-            return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(71,45,123,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case '4c':
-            return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(68,1,84,0.7)'}),
-        text: createTextStyle(feature, resolution, labelText, labelFont,
-                              labelFill, placement, bufferColor,
-                              bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
-    })];
-			break;
-
-        case '0':
-            return [ new ol.style.Style({
-        fill: new ol.style.Fill({color: 'rgba(204,204,204,0.7)'}),
+        fill: new ol.style.Fill({color: 'rgba(204,204,204,0.8)'}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
@@ -96,14 +59,14 @@ function categories_Profilsdtaills_6(feature, value, size, resolution, labelText
 			break;
     }};
 
-var style_Profilsdtaills_6 = function(feature, resolution){
+var style_IndicededfavorisationComRTS_3 = function(feature, resolution){
     var context = {
         feature: feature,
         variables: {}
     };
     
     var labelText = ""; 
-    var value = feature.get("profils_detailles");
+    var value = feature.get("IDefComRTS");
     var labelFont = "10px, sans-serif";
     var labelFill = "#000000";
     var bufferColor = "";
@@ -118,7 +81,7 @@ var style_Profilsdtaills_6 = function(feature, resolution){
         labelText = String("");
     }
     
-    var style = categories_Profilsdtaills_6(feature, value, size, resolution, labelText,
+    var style = categories_IndicededfavorisationComRTS_3(feature, value, size, resolution, labelText,
                           labelFont, labelFill, bufferColor,
                           bufferWidth, placement, textAlign, offsetX, offsetY, overflow, repeat);
 

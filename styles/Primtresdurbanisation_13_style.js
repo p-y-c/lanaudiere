@@ -1,7 +1,7 @@
 var size = 0;
 var placement = 'point';
 
-var style_Primtresdurbanisation_9 = function(feature, resolution){
+var style_Primtresdurbanisation_13 = function(feature, resolution){
     var context = {
         feature: feature,
         variables: {}
@@ -23,7 +23,7 @@ var style_Primtresdurbanisation_9 = function(feature, resolution){
         labelText = String(feature.get("nommun"));
     }
     var style = [ new ol.style.Style({
-        stroke: new ol.style.Stroke({color: 'rgba(0,0,0,1.0)', lineDash: null, lineCap: 'round', lineJoin: 'round', width: 3.8}),
+        stroke: new ol.style.Stroke({color: 'rgba(35,35,35,1.0)', lineDash: null, lineCap: 'round', lineJoin: 'round', width: 4.028}),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth, textAlign, offsetX, offsetY, overflow, repeat)
