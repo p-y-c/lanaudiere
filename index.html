@@ -44,6 +44,395 @@
             margin: 0;
         }
         </style>
+        
+        <style>
+  /* Masque de protection par mot de passe */
+  #password-gate {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: #0f172a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  #password-gate.unlocked {
+    display: none;
+  }
+  .gate-box {
+    background: #ffffff;
+    padding: 28px 24px;
+    border-radius: 10px;
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.4);
+  }
+  .gate-box h2 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    color: #0f172a;
+  }
+  .gate-box p {
+    margin: 0 0 18px 0;
+    font-size: 14px;
+    color: #64748b;
+  }
+  .gate-form {
+    display: flex;
+    gap: 8px;
+  }
+  .gate-form input {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  .gate-form input:focus {
+    outline: 2px solid #0f766e;
+    border-color: transparent;
+  }
+  .gate-form button {
+    background: #0f766e;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 16px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .gate-form button:hover {
+    background: #115e59;
+  }
+  #gate-error {
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 10px;
+    display: none;
+  }
+
+  /* Bandeau de titre discret en haut de la carte */
+  #custom-map-header {
+    position: fixed;
+    top: 12px;
+    left: 55px;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 8px 14px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    font-family: system-ui, -apple-system, sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: calc(100vw - 120px);
+  }
+  #custom-map-header h1 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: #1e293b;
+  }
+  #btn-open-info {
+    background: #0f766e;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  #btn-open-info:hover {
+    background: #115e59;
+  }
+
+  /* Fenêtre modale d'accueil */
+  #info-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(15, 23, 42, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  #info-modal-backdrop.hidden {
+    display: none;
+  }
+  #info-modal-box {
+    background: #ffffff;
+    color: #334155;
+    max-width: 720px;
+    width: 100%;
+    max-height: 85vh;
+    border-radius: 10px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .modal-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8fafc;
+  }
+  .modal-header h2 {
+    margin: 0;
+    font-size: 18px;
+    color: #0f172a;
+  }
+  .modal-close-x {
+    background: none;
+    border: none;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+    color: #64748b;
+  }
+  .modal-body {
+    padding: 20px;
+    overflow-y: auto;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+  .modal-body h2 {
+    margin: 20px 0 12px 0;
+    font-size: 16px;
+    color: #0f172a;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 6px;
+  }
+  .modal-body h2:first-child {
+    margin-top: 0;
+  }
+  .modal-body h3 {
+    margin: 14px 0 4px 0;
+    font-size: 15px;
+    color: #0f766e;
+  }
+  .modal-body p {
+    margin: 0 0 8px 0;
+  }
+  .modal-body ul {
+    margin: 4px 0 10px 0;
+    padding-left: 20px;
+  }
+  .modal-body img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px 0 14px 0;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+  }
+  .tool-callout {
+    background: #f0fdfa;
+    border-left: 3px solid #0f766e;
+    padding: 12px 14px;
+    border-radius: 0 6px 6px 0;
+    margin-bottom: 16px;
+  }
+  .tool-callout h2 {
+    margin-top: 0;
+    border-bottom: none;
+    padding-bottom: 0;
+    color: #0f766e;
+  }
+  .tool-callout p:last-child {
+    margin-bottom: 0;
+  }
+  .modal-footer {
+    padding: 12px 20px;
+    border-top: 1px solid #e2e8f0;
+    text-align: right;
+    background: #f8fafc;
+  }
+  #btn-close-info {
+    background: #0f766e;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  #btn-close-info:hover {
+    background: #115e59;
+  }
+</style>
+
+<!-- 1. Écran de mot de passe -->
+<div id="password-gate">
+  <div class="gate-box">
+    <h2>Accès restreint</h2>
+    <p>Analyse des milieux de vie complets Lanaudière<br>Diagnostic préliminaire</p>
+    <form class="gate-form" id="gate-form">
+      <input type="password" id="gate-input" placeholder="Mot de passe" required autofocus />
+      <button type="submit">Entrer</button>
+    </form>
+    <div id="gate-error">Mot de passe incorrect.</div>
+  </div>
+</div>
+
+<!-- 2. Bandeau supérieur avec le titre et le bouton de réouverture -->
+<div id="custom-map-header">
+  <h1>Analyse des milieux de vie complets Lanaudière - Diagnostic préliminaire</h1>
+  <button id="btn-open-info" type="button">Voir le descriptif des données</button>
+</div>
+
+<!-- 3. Fenêtre modale affichée au démarrage -->
+<div id="info-modal-backdrop" role="dialog" aria-modal="true">
+  <div id="info-modal-box">
+    <div class="modal-header">
+      <h2>Analyse des milieux de vie complets Lanaudière - Diagnostic préliminaire</h2>
+      <button class="modal-close-x" id="btn-x-info" type="button" aria-label="Fermer">&times;</button>
+    </div>
+    <div class="modal-body">
+      <div class="tool-callout">
+        <h2>Utilisation de l’outil de sélection</h2>
+        <p>La boîte de dialogue en bas à gauche permet de sélectionner des hexagones dans les couches de données (toutes les couches sauf « référentiels » et « fonds de carte »), soit un à un, soit avec un polygone, soit par périmètre urbain, pour <b>afficher des données synthèse de la couche active supérieure</b> (la plus haute dans la légende).</p>
+        <p>Il est nécessaire de resélectionner les hexagones lors d’un changement de couche pour rafraîchir les informations.</p>
+      </div>
+
+      <h2>Descriptif des données</h2>
+
+      <h3>Hexagones sans logements</h3>
+      <p>Permet d’appliquer un masque blanc transparent pour se concentrer sur les secteurs habités.</p>
+
+      <h3>Profils</h3>
+      <p>Classification à partir des scores de marchabilité, destination, et habitation :</p>
+      <img alt="Tableau des profils" src="images/tableau_profils.png">
+
+      <h3>Taux de marchabilité</h3>
+      <p>Taux de la voirie considéré comme marchable dans un bassin de 800 mètres à partir du centre de chaque hexagone, selon le réseau de marche. Basé sur la moyenne des rapports [longueur de voie marchable]/[longueur du réseau accessible] pour les voies locales et structurantes. Les voies considérées comme marchables sont les voies limitées à moins de 30 km/h et les voies dotées de trottoirs. Un coefficient de 0,7 est appliqué aux voies dotées d’un seul trottoir.</p>
+
+      <h3>Accessibilité des destinations</h3>
+      <p>Score de 0 à 100, basé sur l’évaluation réalisée par Méandres (score global pondéré calculé afin de refléter la qualité théorique de l’accessibilité à la marche), à partir des destinations suivantes :</p>
+      <ul>
+        <li>Épiceries</li>
+        <li>Pharmacies</li>
+        <li>Écoles</li>
+        <li>Garderies / CPE</li>
+        <li>Bibliothèques</li>
+        <li>Parcs</li>
+      </ul>
+
+      <h3>Taux de ménages locataires</h3>
+      <p>Taux de ménages locataires dans l’aire de diffusion englobant ou couvrant majoritairement l’hexagone, à partir des données du recensement 2021.</p>
+
+      <h3>Diversité de logement selon le nombre de chambres</h3>
+      <p>Sur- ou sous-représentation de certaines catégories de logements en fonction du nombre de chambres dans l’aire de diffusion englobant ou couvrant majoritairement l’hexagone, à partir des données du recensement 2021.</p>
+
+      <h3>Îlots de chaleur urbains</h3>
+      <p>Part de la superficie de l’hexagone couverte par une classe de chaleur 8 ou 9 (îlot de chaleur), à partir des données d’îlots de fraîcheur et de chaleur de l’INSPQ.</p>
+
+      <h3>Superficie de parc « frais » à 400 m</h3>
+      <p>Plus grande superficie couverte par une classe de chaleur 1 à 3 (îlot de fraîcheur) au sein du ou des parcs accessibles à moins de 400 m (selon le réseau de marche), à partir des données d’îlots de fraîcheur et de chaleur de l’INSPQ et des parcs recensés par Méandres.</p>
+
+      <h3>Indice de défavorisation</h3>
+      <p>D’après INSPQ. Regroupement des AD selon la version locale Réseaux territoriaux de services (RTS) de l’indice de défavorisation pour le regroupement 1. Les quintiles combinés vont de C1 (quintile regroupant les AD les plus favorisées matériellement et socialement) à C5 (AD les plus défavorisées matériellement et socialement).</p>
+    </div>
+    <div class="modal-footer">
+      <button id="btn-close-info" type="button">Explorer la carte</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    // Empreinte SHA-256 pour le mot de passe : lanaudiere26
+    const TARGET_HASH = 'b2a25911a2265f0f0ae18e64a4a8702b1d0dc5c1620ba0adf379f2fd5effb554';
+    const SESSION_KEY = 'lanaudiere_map_unlocked';
+
+    const gate = document.getElementById('password-gate');
+    const gateForm = document.getElementById('gate-form');
+    const gateInput = document.getElementById('gate-input');
+    const gateError = document.getElementById('gate-error');
+
+    async function sha256(text) {
+      const data = new TextEncoder().encode(text);
+      const hashBuffer = await crypto.subtle.digest('SHA-256', data);
+      return Array.from(new Uint8Array(hashBuffer))
+        .map(b => b.toString(16).padStart(2, '0'))
+        .join('');
+    }
+
+    // Charge séquentiellement les fichiers data/*.js et initialise la carte
+    async function loadMapScripts() {
+      const deferredScripts = document.querySelectorAll('script.qgis-deferred');
+      for (const oldScript of deferredScripts) {
+        await new Promise((resolve, reject) => {
+          const newScript = document.createElement('script');
+          if (oldScript.src) {
+            newScript.src = oldScript.src;
+            newScript.onload = resolve;
+            newScript.onerror = reject;
+            document.body.appendChild(newScript);
+          } else {
+            newScript.textContent = oldScript.textContent;
+            document.body.appendChild(newScript);
+            resolve();
+          }
+          oldScript.remove();
+        });
+      }
+    }
+
+    function unlockMap() {
+      gate.classList.add('unlocked');
+      loadMapScripts();
+    }
+
+    if (sessionStorage.getItem(SESSION_KEY) === 'true') {
+      unlockMap();
+    }
+
+    gateForm.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      const enteredHash = await sha256(gateInput.value);
+      if (enteredHash === TARGET_HASH) {
+        sessionStorage.setItem(SESSION_KEY, 'true');
+        unlockMap();
+      } else {
+        gateError.style.display = 'block';
+        gateInput.value = '';
+        gateInput.focus();
+      }
+    });
+
+    // Gestion de la fenêtre modale d'information
+    const modal = document.getElementById('info-modal-backdrop');
+    const openBtn = document.getElementById('btn-open-info');
+    const closeBtn = document.getElementById('btn-close-info');
+    const closeX = document.getElementById('btn-x-info');
+
+    function openModal() { modal.classList.remove('hidden'); }
+    function closeModal() { modal.classList.add('hidden'); }
+
+    openBtn.addEventListener('click', openModal);
+    closeBtn.addEventListener('click', closeModal);
+    closeX.addEventListener('click', closeModal);
+
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) closeModal();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+    });
+  })();
+</script>
+        
         <title>Lanaudière - Profils (décembre 2026)</title>
     </head>
     <body>
