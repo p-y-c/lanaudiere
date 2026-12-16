@@ -1,4 +1,4 @@
-/* qgis2web custom JavaScript. Loaded after the generated map scripts. */
+/* qgis2web custom JavaScript. Loaded after the generated map scripts. TEST */ 
 (function () {
   if (typeof jsonSource_Profilsparent_11 === 'undefined') {
     console.warn('Source de référence jsonSource_Profilsparent_11 introuvable.');
